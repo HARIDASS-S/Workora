@@ -1,0 +1,22 @@
+{
+  "dataset": "Fashion-MNIST",
+  "class_names": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "train_images": 60000,
+  "test_images": 10000,
+  "epochs": 10,
+  "test_accuracy": 0.8722000122070312,
+  "test_loss": 0.39354783296585083,
+  "parameter_count": 101770,
+  "tensorflow_version": "2.17.1"
+}
